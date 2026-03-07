@@ -1,2 +1,26 @@
-# c--addressbook-project
-use c++ creat a addressbook
+# C++ 通讯录管理系统
+
+一个基于 C++ 控制台的通讯录管理系统，支持联系人的增删改查、批量导入导出等功能。
+
+## 功能特性
+- ✅ 添加联系人（姓名、电话、邮箱、地址等）
+- ✅ 删除联系人（按姓名/电话删除）
+- ✅ 查询联系人（支持模糊搜索）
+- ✅ 修改联系人信息
+- ✅ 显示所有联系人
+- ✅ 批量导入/导出联系人（支持文本格式）
+
+## 快速开始
+
+### 环境要求
+- C++ 编译器（GCC/Clang/MSVC）
+- 支持 C++11 及以上标准
+
+### 编译运行
+```bash
+# 编译（以 GCC 为例）
+g++ 源文件.cpp -o addressbook
+
+# 运行
+./addressbook  # Linux/macOS
+addressbook.exe  # Windows
